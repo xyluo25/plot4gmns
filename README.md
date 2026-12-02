@@ -1,6 +1,6 @@
 div# Plot4GMNS: An open-source academic research tool for visualizing multimodal networks for transportation system modeling and optimization
 
-[![Codacy Badge](https://app.codacy.com/project/badge/Grade/fa4f13889fb546afb83b1a174210e9cc)](https://app.codacy.com/gh/xyluo25/plot4gmns/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade) [![Downloads](https://static.pepy.tech/badge/plot4gmns)](https://pepy.tech/project/plot4gmns) [![PyPI version](https://badge.fury.io/py/plot4gmns.svg)](https://badge.fury.io/py/plot4gmns) [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://GitHub.com/Naereen/StrapDown.js/graphs/commit-activity)[![Ask Me Anything !](https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg)](https://GitHub.com/Naereen/ama)
+[![Read the Docs](https://app.readthedocs.org/projects/plot4gmns/badge/?version=latest)](https://plot4gmns.readthedocs.io/en/latest/) [![Codacy Badge](https://app.codacy.com/project/badge/Grade/fa4f13889fb546afb83b1a174210e9cc)](https://app.codacy.com/gh/xyluo25/plot4gmns/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade) [![Downloads](https://static.pepy.tech/badge/plot4gmns)](https://pepy.tech/project/plot4gmns) [![PyPI version](https://badge.fury.io/py/plot4gmns.svg)](https://badge.fury.io/py/plot4gmns) [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://GitHub.com/Naereen/StrapDown.js/graphs/commit-activity)[![Ask Me Anything !](https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg)](https://GitHub.com/Naereen/ama)
 
 **Authors:** Dr. Junhua Chen, Zanyang Cui, Xiangyong Luo
 
@@ -39,7 +39,7 @@ Open `plot4gmns_vis_map.html` in `build/plot4gmns-tutorial/p4g_fig_results` to e
 
 Use the notebook to run one plot per cell. The manual explains how to read and customize the figures and troubleshoot common issues. [Python script](tutorial/plot4gmns_tutorial.py) · [Tempe notebook](tutorial/plot4gmns_toturial_notebook.ipynb) · [User manual (PDF)](docs/User%20Guide/plot4gmns_user_guide20261201.pdf) · [LaTeX source](docs/User%20Guide/plot4gmns_user_guide.tex)
 
-<img src="docs/media/tempe/interactive_map.png" width="800" alt="Tempe roads and points of interest in the Kepler.gl interface on a dark basemap"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/interactive_map.png" width="800" alt="Tempe roads and points of interest in the Kepler.gl interface on a dark basemap"><br/>
 
 Tempe in Kepler.gl with the CARTO Dark Matter basemap. Map data © OpenStreetMap contributors. [CARTO basemaps](https://docs.carto.com/faqs/carto-basemaps) · [OpenStreetMap attribution](https://www.openstreetmap.org/copyright)
 
@@ -105,15 +105,15 @@ if mnet.zone_loaded:
     p4g.show_gmns_zones(mnet).show()
 ```
 
-<img src="docs/media/tempe/network_nodes.png" width="800" alt="GMNS nodes in central Tempe"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_nodes.png" width="800" alt="GMNS nodes in central Tempe"><br/>
 
-<img src="docs/media/tempe/network_links.png" width="800" alt="GMNS road links in central Tempe"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_links.png" width="800" alt="GMNS road links in central Tempe"><br/>
 
-<img src="docs/media/tempe/network_links_combine.png" width="800" alt="Tempe GMNS nodes overlaid with road links"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_links_combine.png" width="800" alt="Tempe GMNS nodes overlaid with road links"><br/>
 
-<img src="docs/media/tempe/network_pois.png" width="800" alt="Points of interest in central Tempe"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_pois.png" width="800" alt="Points of interest in central Tempe"><br/>
 
-<img src="docs/media/tempe/network_zones.png" width="800" alt="GRID2DEMAND analysis zones for the Tempe network"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_zones.png" width="800" alt="GRID2DEMAND analysis zones for the Tempe network"><br/>
 
 ### Travel modes
 
@@ -126,7 +126,7 @@ cf = p4g.show_network_by_modes(mnet=mnet)
 cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_mode.png" width="800" alt="Central Tempe road links and points of interest for the prepared travel modes"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_mode.png" width="800" alt="Central Tempe road links and points of interest for the prepared travel modes"><br/>
 
 The bicycle figure uses a separate Tempe export with `bike` in `allowed_uses`. Load a bicycle-enabled GMNS network before running this filter.
 
@@ -137,7 +137,7 @@ if cf is not None:
     cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_bike_mode.png" width="800" alt="Central Tempe bicycle links from a bike-only OSM2GMNS export"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_bike_mode.png" width="800" alt="Central Tempe bicycle links from a bike-only OSM2GMNS export"><br/>
 
 ### Signalized intersections
 
@@ -149,7 +149,7 @@ if cf is not None:
     cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_node_type.png" width="800" alt="Signalized intersections in central Tempe marked with red diamonds"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_node_type.png" width="800" alt="Signalized intersections in central Tempe marked with red diamonds"><br/>
 
 ### Link types
 
@@ -160,7 +160,7 @@ cf = p4g.show_network_by_link_types(mnet=mnet, link_types=["secondary", "tertiar
 cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_link_type.png" width="800" alt="Secondary and tertiary road links in central Tempe"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_link_type.png" width="800" alt="Secondary and tertiary road links in central Tempe"><br/>
 
 ### Link ranges
 
@@ -170,7 +170,7 @@ cf = p4g.show_network_by_link_length(mnet=mnet,min_length=10,max_length=50)
 cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_link_length.png" width="800" alt="Central Tempe links between 10 and 50 metres long"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_link_length.png" width="800" alt="Central Tempe links between 10 and 50 metres long"><br/>
 
 ```python
 # show network by given link lane range
@@ -178,7 +178,7 @@ cf = p4g.show_network_by_link_lanes(mnet=mnet,min_lanes=1,max_lanes=3)
 cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_link_lane.png" width="800" alt="Central Tempe links with one to three lanes"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_link_lane.png" width="800" alt="Central Tempe links with one to three lanes"><br/>
 
 ```python
 # show network by given link free speed range
@@ -186,7 +186,7 @@ cf = p4g.show_network_by_link_free_speed(mnet=mnet,min_free_speed=10,max_free_sp
 cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_link_free_speed.png" width="800" alt="Central Tempe links with free-flow speeds from 10 to 40 kilometres per hour"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_link_free_speed.png" width="800" alt="Central Tempe links with free-flow speeds from 10 to 40 kilometres per hour"><br/>
 
 ### Link distributions
 
@@ -199,7 +199,7 @@ if cf is not None:
     cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_link_lane_distribution.png" width="800" alt="Central Tempe road links drawn with widths proportional to their lane counts"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_link_lane_distribution.png" width="800" alt="Central Tempe road links drawn with widths proportional to their lane counts"><br/>
 
 The capacity figure uses a separate Tempe export with numeric `capacity` values from OSM2GMNS defaults.
 
@@ -210,7 +210,7 @@ if cf is not None:
     cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_link_capacity_distribution.png" width="800" alt="Central Tempe road-link capacity using OSM2GMNS defaults"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_link_capacity_distribution.png" width="800" alt="Central Tempe road-link capacity using OSM2GMNS defaults"><br/>
 
 ```python
 # show network by link free speed distribution
@@ -219,7 +219,7 @@ if cf is not None:
     cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_link_free_speed_distribution.png" width="800" alt="Central Tempe road links drawn with widths proportional to free-flow speeds"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_link_free_speed_distribution.png" width="800" alt="Central Tempe road links drawn with widths proportional to free-flow speeds"><br/>
 
 ### POI types
 
@@ -228,7 +228,7 @@ cf = p4g.show_network_by_poi_types(mnet=mnet, poi_type=["apartments", "park"])
 cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_poi_type.png" width="800" alt="Apartments and parks highlighted in central Tempe"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_poi_type.png" width="800" alt="Apartments and parks highlighted in central Tempe"><br/>
 
 ### POI trip distributions
 
@@ -255,7 +255,7 @@ cf = p4g.show_network_demand_matrix_heatmap(mnet)
 cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_demand_matrix_heatmap.png" width="800" alt="Blue-to-red heatmap of estimated Tempe origin-destination trip volumes"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_demand_matrix_heatmap.png" width="800" alt="Blue-to-red heatmap of estimated Tempe origin-destination trip volumes"><br/>
 
 ### Demand flow map
 
@@ -267,7 +267,7 @@ if cf is not None:
     cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_demand_od.png" width="800" alt="Tempe’s 150 highest-volume interzone flows drawn between zone centroids"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_demand_od.png" width="800" alt="Tempe’s 150 highest-volume interzone flows drawn between zone centroids"><br/>
 
 <a name="advance-usage"></a>
 
@@ -288,7 +288,7 @@ finally:
     mnet.node_loaded = show_nodes
 ```
 
-<img src="docs/media/tempe/network_by_link_lane_distribution2.png" width="800" alt="Tempe road lane counts and points of interest shown together"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_link_lane_distribution2.png" width="800" alt="Tempe road lane counts and points of interest shown together"><br/>
 
 **Step 2. Overlay network layers**
 
@@ -301,7 +301,7 @@ p4g.show_gmns_poi(tempe_layers, fig_obj=cf)
 cf.show()
 ```
 
-<img src="docs/media/tempe/network_links_and_pois.png" width="800" alt="Central Tempe road links with a points-of-interest overlay"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_links_and_pois.png" width="800" alt="Central Tempe road links with a points-of-interest overlay"><br/>
 
 **Step 3: Set the drawing style**
 
@@ -334,7 +334,7 @@ cf = p4g.show_network_by_modes(mnet=mnet)
 cf.show()
 ```
 
-<img src="docs/media/tempe/network_by_mode2.png" width="800" alt="Central Tempe with green road links and gray points of interest"><br/>
+<img src="https://raw.githubusercontent.com/xyluo25/plot4gmns/main/docs/media/tempe/network_by_mode2.png" width="800" alt="Central Tempe with green road links and gray points of interest"><br/>
 
 <a name="contributing"></a>
 

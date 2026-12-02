@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-02
+
+- Added a Read the Docs build status badge to `README.md` for quick access to the latest Plot4GMNS documentation. Verified that the badge URL serves an SVG and the link opens the documentation.
+- Replaced 22 relative image paths in `README.md` with direct GitHub PNG URLs so the figures load on PyPI. All 22 URLs returned PNGs, and both the wheel and source distribution passed `twine check --strict` and retained all 22 image URLs after Markdown rendering.
+
 ## 2026-12-01
 
 - Added `tempe.osm` from OpenStreetMap relation `110833` using the Lambert Overpass endpoint after the endpoint built into `osm2gmns` failed its TLS handshake. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
